@@ -1,6 +1,7 @@
 // 필터맞춤 검색·교체일 계산 (data.js의 FM_DATA, FM_SRC 사용)
 {
-const D=window.FM_DATA||[],S=window.FM_SRC||{};
+const kind=document.body.dataset.kind||'공기청정기';
+const D=(window.FM_DATA||[]).filter(d=>(d.k||'공기청정기')===kind),S=window.FM_SRC||{};
 const page=document.body.dataset.brand||'';
 const esc=s=>String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const norm=s=>s.toLowerCase().replace(/[\s\-\/()˚㎡·]/g,'');
@@ -13,11 +14,11 @@ if(chips&&!page){
   chips.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;brand=t.dataset.b;for(const x of chips.children)x.setAttribute('aria-pressed',x===t);render()});
 }
 const rt=document.getElementById('rt'),cnt=document.getElementById('cnt'),res=document.getElementById('res');
-const base=page?page+' 공기청정기 필터':'전체 필터';
+const base=page?page+' '+kind+' 필터':kind+' 필터 전체';
 function render(){
   const q=norm(query);
   const list=D.map((d,i)=>({...d,i})).filter(d=>(brand==='전체'||d.b===brand)&&(!q||norm(d.b+d.m+d.c+d.n).includes(q)));
-  rt.textContent=query?`"${query}" 검색 결과`:(brand==='전체'?base:brand+' 공기청정기 필터');
+  rt.textContent=query?`"${query}" 검색 결과`:(brand==='전체'?base:brand+' '+kind+' 필터');
   cnt.textContent=list.length+'건';
   res.innerHTML=list.length?list.map(d=>{const s=S[d.s];return `<article class="lab">
     <div class="b">${esc(d.b)}</div><h3 class="m">${esc(d.m)}</h3>

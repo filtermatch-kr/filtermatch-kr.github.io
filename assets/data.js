@@ -511,6 +511,116 @@ window.FM_DATA=[
 "t": "o",
 "s": "d1",
 "l": "https://link.coupang.com/a/jkNYRW006K"
+},
+{
+"k": "정수기",
+"b": "삼성전자",
+"m": "Bespoke 정수기 (RWP5 계열) / Bespoke AI 정수기 (RWP70*15AN*) / AI 얼음정수기 (RWP90*15AN*)",
+"c": "HAF-HIM",
+"n": "4단계 필터 (세디먼트·PRE 카본·UF·PLUS 카본)",
+"t": "o",
+"s": "sw1",
+"l": "https://link.coupang.com/a/jkOSzRojtI"
+},
+{
+"k": "정수기",
+"b": "삼성전자",
+"m": "BESPOKE 냉장고·정수기 (모듈형)",
+"c": "HAF-HIN",
+"n": "4단계 교체용 정수필터",
+"t": "o",
+"s": "sw2",
+"l": "https://link.coupang.com/a/jkOSKmhjKD"
+},
+{
+"k": "정수기",
+"b": "삼성전자",
+"m": "냉장고 RF85·RF73M·RF64J·RH81J 등 (적용 모델 표 참고)",
+"c": "HAF-CIN",
+"n": "냉장고 정수필터 (약 6개월 교체 권장)",
+"t": "o",
+"s": "sw3",
+"l": "https://link.coupang.com/a/jkOSUJl75U"
+},
+{
+"k": "정수기",
+"b": "삼성전자",
+"m": "양문형 냉장고 RS24·RS25·RS27 등 (적용 모델 표 참고)",
+"c": "HAFIN1",
+"n": "냉장고 정수필터",
+"t": "o",
+"s": "sw4",
+"l": "https://link.coupang.com/a/jkOS430MFw"
+},
+{
+"k": "정수기",
+"b": "코웨이",
+"m": "CHP-8100",
+"c": "CHP-8100 호환",
+"n": "1년 관리 필터 세트 (호환품)",
+"t": "c",
+"s": "c1",
+"l": "https://link.coupang.com/a/jkOTu2Id5w"
+},
+{
+"k": "정수기",
+"b": "쿠쿠전자",
+"m": "CP-A401HB",
+"c": "CP-A401HB 호환",
+"n": "전체 필터 세트 (호환품)",
+"t": "c",
+"s": "c2",
+"l": "https://link.coupang.com/a/jkOTFfZ6iq"
+},
+{
+"k": "정수기",
+"b": "쿠쿠전자",
+"m": "CP-OR601HW",
+"c": "CP-OR601HW 호환",
+"n": "1년 필터 세트 (호환품)",
+"t": "c",
+"s": "c3",
+"l": "https://link.coupang.com/a/jkOTPnsYub"
+},
+{
+"k": "정수기",
+"b": "청호나이스",
+"m": "ETREBIEN-2 (이트레비엔2)",
+"c": "ETREBIEN-2 호환",
+"n": "필터 세트 (호환품)",
+"t": "c",
+"s": "c4",
+"l": "https://link.coupang.com/a/jkOTZJXse4"
+},
+{
+"k": "정수기",
+"b": "한일전기",
+"m": "PHILEO-915UFC",
+"c": "PHILEO-915UFC 호환",
+"n": "전체 필터 세트 (호환품)",
+"t": "c",
+"s": "c5",
+"l": "https://link.coupang.com/a/jkOUagfE9k"
+},
+{
+"k": "정수기",
+"b": "LG전자",
+"m": "퓨리케어 WU903ACB",
+"c": "WU903ACB 호환",
+"n": "1년 관리 필터 세트 (호환품)",
+"t": "c",
+"s": "c6",
+"l": "https://link.coupang.com/a/jkOUwudXfE"
+},
+{
+"k": "정수기",
+"b": "코오롱",
+"m": "하이필 U5-HS1",
+"c": "U5-HS1 호환",
+"n": "1년 관리 필터 세트 (호환품)",
+"t": "c",
+"s": "c7",
+"l": "https://link.coupang.com/a/jkOUGwqGm4"
 }
 ];
-window.FM_SRC={"d1": {"n": "다나와 공기청정기 필터 기획전", "u": "https://plan.danawa.com/info/?nPlanSeq=12133"}, "w1": {"n": "다나와 위닉스 제로 시리즈 필터 총정리", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=8185"}, "w2": {"n": "다나와 위닉스 타워 시리즈 필터 총정리", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=8184"}, "w3": {"n": "다나와 위닉스 필터 기획전", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=8406"}, "wg": {"n": "G마켓 위닉스 본사직영관", "u": "https://www.gmarket.co.kr/n/brandshop/winix/all?p=1"}, "ss": {"n": "삼성전자서비스 부품 쇼핑", "u": "https://www.samsungsvc.co.kr/shop/product/0000005431"}, "cu": {"n": "SSG 상품 정보", "u": "https://m.ssg.com/item/itemView.ssg?itemId=1000690568473"}, "cx": {"n": "SSG 상품 정보", "u": "https://www.ssg.com/item/itemView.ssg?itemId=1000039670565"}, "s7": {"n": "다나와 삼성 블루스카이 필터 총정리", "u": "https://plan.danawa.com/info/?nPlanSeq=7894"}, "s8": {"n": "다나와 삼성 비스포크 큐브에어 필터 정리", "u": "https://plan.danawa.com/info/?nPlanSeq=7892"}, "sa": {"n": "다나와 CFX-A100D 상품 정보", "u": "https://prod.danawa.com/info/?pcode=3788002"}, "l1": {"n": "다나와 LG 퓨리케어 시리즈 필터 총정리", "u": "https://plan.danawa.com/info/?nPlanSeq=7895"}, "l2": {"n": "다나와 공기청정기 필터 기획전 (LG)", "u": "https://plan.danawa.com/info/?nPlanSeq=8406"}, "l3": {"n": "다나와 LG 퓨리케어 필터 기획전", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=7896"}};
+window.FM_SRC={"d1": {"n": "다나와 공기청정기 필터 기획전", "u": "https://plan.danawa.com/info/?nPlanSeq=12133"}, "w1": {"n": "다나와 위닉스 제로 시리즈 필터 총정리", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=8185"}, "w2": {"n": "다나와 위닉스 타워 시리즈 필터 총정리", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=8184"}, "w3": {"n": "다나와 위닉스 필터 기획전", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=8406"}, "wg": {"n": "G마켓 위닉스 본사직영관", "u": "https://www.gmarket.co.kr/n/brandshop/winix/all?p=1"}, "ss": {"n": "삼성전자서비스 부품 쇼핑", "u": "https://www.samsungsvc.co.kr/shop/product/0000005431"}, "cu": {"n": "SSG 상품 정보", "u": "https://m.ssg.com/item/itemView.ssg?itemId=1000690568473"}, "cx": {"n": "SSG 상품 정보", "u": "https://www.ssg.com/item/itemView.ssg?itemId=1000039670565"}, "s7": {"n": "다나와 삼성 블루스카이 필터 총정리", "u": "https://plan.danawa.com/info/?nPlanSeq=7894"}, "s8": {"n": "다나와 삼성 비스포크 큐브에어 필터 정리", "u": "https://plan.danawa.com/info/?nPlanSeq=7892"}, "sa": {"n": "다나와 CFX-A100D 상품 정보", "u": "https://prod.danawa.com/info/?pcode=3788002"}, "l1": {"n": "다나와 LG 퓨리케어 시리즈 필터 총정리", "u": "https://plan.danawa.com/info/?nPlanSeq=7895"}, "l2": {"n": "다나와 공기청정기 필터 기획전 (LG)", "u": "https://plan.danawa.com/info/?nPlanSeq=8406"}, "sw1": {"n": "삼성닷컴 HAF-HIM 필터", "u": "https://www.samsung.com/sec/kitchen-accessories/accessories-haf-him-d2c/HAF-HIM"}, "sw2": {"n": "삼성전자서비스 HAF-HIN", "u": "https://www.samsungsvc.co.kr/shop/product/0000144546"}, "sw3": {"n": "삼성전자서비스 HAF-CIN", "u": "https://www.samsungsvc.co.kr/shop/product/0000006127"}, "sw4": {"n": "삼성전자서비스 HAFIN1", "u": "https://www.samsungsvc.co.kr/shop/product/0000005038"}, "c1": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/2672658170"}, "c2": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/2698444332"}, "c3": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/2761776515"}, "c4": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/1508737991"}, "c5": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/1821279257"}, "c6": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/8660422772"}, "c7": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/2697055386"}, "l3": {"n": "다나와 LG 퓨리케어 필터 기획전", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=7896"}};
