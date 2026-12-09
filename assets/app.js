@@ -26,7 +26,7 @@ function render(){
     <span class="tag ${d.t}">${d.t==='o'?'제조사 필터 코드':'호환 필터'}</span>
     <div class="n">${esc(d.n)}</div>
     ${s?`<div class="src">출처: <a href="${esc(s.u)}" rel="nofollow noopener">${esc(s.n)}</a></div>`:''}
-    <div class="acts"><a href="${esc(buy(d))}" rel="nofollow sponsored noopener">최저가 보기</a><button type="button" data-i="${d.i}">교체일 계산</button></div>
+    <div class="acts"><a href="${esc(buy(d))}" rel="nofollow sponsored noopener">쿠팡에서 보기</a><button type="button" data-i="${d.i}">교체일 계산</button></div>
   </article>`}).join(''):`<div class="empty">찾는 제품이 아직 없습니다. 시리즈명 일부(예: 블루스카이, 제로, 퓨리케어)나 본체 라벨의 필터 코드로 다시 검색해 보세요.</div>`;
 }
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();query=document.getElementById('q').value.trim();render()});

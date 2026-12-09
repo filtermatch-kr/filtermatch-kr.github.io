@@ -7,3 +7,5 @@
 - `build.py`: `python3 src/build.py` 실행 시 저장소 루트에 index.html, brand/*.html, water.html, privacy.html, sitemap.xml 생성
 - `pending_links.txt`: 파트너스 링크가 아직 없는 필터 코드 목록
 - 원칙: 공개 자료로 확인된 항목만 추가, 각 항목에 출처 키 필수
+- `guides.py`: 해설 글(GUIDES), 브랜드 페이지 소개(BRAND_INTRO), 소개 페이지(ABOUT), 참고 자료(REF). 새 글은 GUIDES 맨 뒤에 추가하고 출처 키를 REF에 넣는다. 제조사 고객지원 등 공개 자료로 확인한 사실만 쓴다.
+- 카드는 빌드 때 HTML에 미리 들어가고(검색엔진이 읽을 수 있게), 브라우저에서는 app.js가 검색·필터링을 맡는다.
