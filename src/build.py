@@ -33,6 +33,11 @@ SRC={
  'c6':{'n':'11번가 판매 페이지','u':'https://www.11st.co.kr/products/8660422772'},
  'c7':{'n':'11번가 판매 페이지','u':'https://www.11st.co.kr/products/2697055386'},
  'l3':{'n':'다나와 LG 퓨리케어 필터 기획전','u':'https://plan.danawa.com/info/index.php?nPlanSeq=7896'},
+ 'dy1':{'n':'다이슨코리아 공식몰 360º 글라스 헤파+탄소 필터','u':'https://www.dyson.co.kr/360-glass-hepa-carbon-air-purifier-filter'},
+ 'dy2':{'n':'다이슨코리아 공식몰 헤파 H13 필터','u':'https://www.dyson.co.kr/hepa-h13-filter-972132-01'},
+ 'xm1':{'n':'Xiaomi 공식 — 4 Lite 필터 사양','u':'https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite-filter/specs/'},
+ 'xm2':{'n':'Xiaomi 공식 — 공기청정기 4 필터 사양','u':'https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-filter/specs/'},
+ 'xm3':{'n':'Mi Store 스위스 — 샤오미 공기청정기 교체 필터 호환표','u':'https://helpcenter.mi-store.ch/en/support/solutions/articles/77000601066-which-replacement-filter-is-compatible-with-my-air-purifier-'},
 }
 os.makedirs(OUT+'/assets',exist_ok=True); os.makedirs(OUT+'/brand',exist_ok=True); os.makedirs(OUT+'/guide',exist_ok=True)
 open(OUT+'/assets/data.js','w').write('window.FM_DATA='+json.dumps(D,ensure_ascii=False,indent=0)+';\nwindow.FM_SRC='+json.dumps(SRC,ensure_ascii=False)+';\n')
@@ -45,7 +50,9 @@ BR=[('samsung','삼성전자','삼성','삼성 공기청정기 필터 찾기 —
  ('winix','위닉스','위닉스','위닉스 공기청정기 필터 찾기 — 제로·타워 모델별 필터 코드',
   ['위닉스 필터 코드는 <b>CAF-</b>로 시작합니다.','같은 이름이라도 연식에 따라 필터가 다릅니다. 제로 플러스는 17·18년형(CAF-B0S4)과 19·20년형(CAF-H0S6)이 다르고, 제로 2.0도 18년형과 19년형이 다릅니다.','타워 XQ 역시 17년형과 19년형 필터가 다르니 본체 라벨의 연식을 확인하세요.']),
  ('cuckoo','쿠쿠전자','쿠쿠','쿠쿠 공기청정기 필터 찾기 — 모델별 필터 코드',
-  ['쿠쿠 공기청정기 모델명은 <b>AC-</b>로, 필터 코드는 <b>ACF-</b> 또는 <b>ACFS-</b>로 시작합니다.','판매처에서는 필터 모양별로 W툴·U툴·X툴처럼 부르기도 합니다.','모델명 끝 글자(색상·옵션)가 달라도 같은 필터를 쓰는 경우가 많지만, 구매 전 판매 페이지의 적용 모델을 꼭 확인하세요.'])]
+  ['쿠쿠 공기청정기 모델명은 <b>AC-</b>로, 필터 코드는 <b>ACF-</b> 또는 <b>ACFS-</b>로 시작합니다.','판매처에서는 필터 모양별로 W툴·U툴·X툴처럼 부르기도 합니다.','모델명 끝 글자(색상·옵션)가 달라도 같은 필터를 쓰는 경우가 많지만, 구매 전 판매 페이지의 적용 모델을 꼭 확인하세요.']),
+ ('xiaomi','샤오미','샤오미','샤오미 공기청정기 필터 찾기 — 미에어·스마트 공기청정기 4 필터 코드',
+  ['샤오미 필터 모델명은 M8R-FLH, M17-FLP-GL처럼 <b>M…-FL…</b> 형태입니다. 본체 모델명과는 다른 번호입니다.','이름에 같은 "4"가 들어가도 공기청정기 4와 4 Lite 필터는 지름과 높이가 달라 서로 맞지 않습니다.','필터 잔여 수명은 Xiaomi Home 앱에서 확인할 수 있습니다.'])]
 e=html.escape
 def nav(cur):
     items=[('/','홈')]+[('/brand/%s.html'%s,short) for s,b,short,t,tips in BR]+[('/water.html','정수기'),('/guide/','가이드'),('/about.html','소개')]

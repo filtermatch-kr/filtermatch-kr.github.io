@@ -19,6 +19,18 @@ REF={
  'wx_zero':('다나와 — 위닉스 제로 시리즈 필터 총정리','https://plan.danawa.com/info/index.php?nPlanSeq=8185'),
  'en1822':('MANN+HUMMEL — EN 1822 필터 등급 기준','https://airfiltration.mann-hummel.com/air-knowledge/filtration-standards/en1822'),
  'hepa_wiki':('Wikipedia — HEPA (EN 1822·ISO 29463 등급표)','https://en.wikipedia.org/wiki/HEPA'),
+ 'dy_glass':('다이슨코리아 — 360º 글라스 헤파+탄소 필터(965432-01)','https://www.dyson.co.kr/360-glass-hepa-carbon-air-purifier-filter'),
+ 'dy_tp04':('다이슨코리아 고객지원 — 다이슨 퓨어쿨 공기청정기(TP04) 필터','https://www.dyson.co.kr/support/replacement-parts/air-treatment/tp04'),
+ 'dy_filter':('다이슨코리아 — 공기청정기 필터 교체 안내·자주 묻는 질문','https://www.dyson.co.kr/support/purifier-filter'),
+ 'dy_h13':('다이슨코리아 — 헤파 H13 필터(972132-01)','https://www.dyson.co.kr/hepa-h13-filter-972132-01'),
+ 'dy_bp04':('다이슨코리아 고객지원 — 빅+콰이엇 포름알데히드(BP04) 필터','https://www.dyson.co.kr/support/replacement-parts/air-treatment/bp04'),
+ 'dy_parts':('다이슨코리아 고객지원 — 공기청정기 기기별 필터 선택','https://www.dyson.co.kr/support/replacement-parts/air-treatment'),
+ 'dy_us':('Dyson US — Genuine Filter (TP06, HP06, PH01, PH02) 970341-01','https://www.dyson.com/support/journey/spare-details.970341-01'),
+ 'xm_4l':('Xiaomi — Smart Air Purifier 4 Lite Filter 사양','https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite-filter/specs/'),
+ 'xm_4':('Xiaomi — Smart Air Purifier 4 Filter 사양','https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-filter/specs/'),
+ 'xm_4p':('Xiaomi — Smart Air Purifier 4 Filter 제품 안내','https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-filter'),
+ 'xm_faq':('Xiaomi 고객지원 — 4 Lite 필터는 어느 모델에 쓸 수 있나요','https://www.mi.com/global/support/faq/details/KA-632882'),
+ 'xm_ch':('Mi Store 스위스 — 샤오미 공기청정기 교체 필터 호환표','https://helpcenter.mi-store.ch/en/support/solutions/articles/77000601066-which-replacement-filter-is-compatible-with-my-air-purifier-'),
  'ajd':('아정당 — 공기청정기 필터 종류·등급 정리(다나와리서치 판매 비중 인용)','https://www.ajd.co.kr/contents/basic-tip/detail/%EA%B3%B5%EA%B8%B0%EC%B2%AD%EC%A0%95%EA%B8%B0_%ED%95%84%ED%84%B0%2C_%EC%A2%85%EB%A5%98%EB%B3%84_%EC%96%B4%EB%96%A4_%ED%9A%A8%EA%B3%BC%EA%B0%80_%EC%9E%88%EC%9D%84%EA%B9%8C_%ED%97%A4%ED%8C%8C%ED%95%84%ED%84%B0%2C_%EA%B5%90%EC%B2%B4%EC%A3%BC%EA%B8%B0%2C_%EC%B2%AD%EC%86%8C_%EC%B4%9D%EC%A0%95%EB%A6%AC-6393'),
 }
 
@@ -63,6 +75,17 @@ BRAND_INTRO={
 <li>아래 검색창에 모델명 앞부분(예: AC-12)을 넣어 맞는 필터 코드를 찾습니다.</li>
 <li>판매 페이지의 '적용 모델' 목록에 내 모델명이 있는지 한 번 더 확인합니다.</li></ol>
 <p>쿠쿠 항목은 아직 4건으로, 판매처가 적용 모델을 밝힌 것만 올렸습니다. 공식 자료로 확인되는 대로 늘려 갑니다.</p>''',[]),
+'xiaomi':('''<h2>샤오미 공기청정기 필터, 세대별로 다릅니다</h2>
+<p>샤오미 공기청정기 필터는 원통형 일체형입니다. Xiaomi는 4 시리즈 필터를 <b>프리필터 + 고효율 필터 + 활성탄</b> 3겹 구조로 설명합니다. 겉모양은 비슷해도 세대마다 지름과 높이가 달라, 본체 이름을 정확히 알고 골라야 합니다.</p>
+<table><thead><tr><th>필터 모델</th><th>적용 본체</th><th>크기(지름×높이)</th><th>교체 권장</th></tr></thead><tbody>
+<tr><td>M8R-FLH</td><td>미에어 2·2C·2S·2H·3C·3H·Pro</td><td>-</td><td>6~12개월</td></tr>
+<tr><td>M16R-FLP-GL</td><td>스마트 공기청정기 4</td><td>210×293mm</td><td>6~12개월</td></tr>
+<tr><td>M17-FLP-GL</td><td>스마트 공기청정기 4 Lite</td><td>200×310mm</td><td>6~12개월</td></tr>
+</tbody></table>
+<h2>4와 4 Lite는 서로 안 맞습니다</h2>
+<p>Xiaomi는 4 Lite 필터가 4 Lite 한 모델에만 맞는다고 안내하고, 공기청정기 4 필터도 4 전용이라고 밝힙니다. 표처럼 4 Lite용이 지름은 10mm 작고 높이는 17mm 높습니다. 상품명에 '4'만 보고 담지 말고 'Lite'가 붙는지까지 확인하세요.</p>
+<h2>교체 시기 확인</h2>
+<p>Xiaomi Home 앱에서 필터 사용량을 볼 수 있고, 앱이 사용 패턴으로 교체 시기를 추정해 줍니다. 해외 판매처 Mi Store 스위스는 공기청정기 4 정품 필터(M16R-FLP-GL)가 단종됐다고 안내하니, 구하기 어렵다면 판매 페이지의 적용 모델을 꼼꼼히 보고 고르세요.</p>''',['xm_4l','xm_4','xm_4p','xm_faq','xm_ch']),
 }
 
 GUIDES=[
@@ -175,6 +198,43 @@ body='''<p class="lead">공기청정기 안에는 보통 필터가 2~3겹 들어
 <li>교체 후: 필터 리셋, 교체 날짜 기록</li>
 </ul>''',
 refs=['ss_kind','ss_hepa','ss_sky','lg_cycle','lg_sys','wx_tower']),
+dict(slug='dyson-filter',title='다이슨 공기청정기 필터 고르는 법 — 모델별 정품 필터와 교체 주기',
+desc='TP04·TP07·HP09·PH04·빅앤콰이엇 등 다이슨 공기청정기 모델별 정품 필터 품번과 교체 주기를 다이슨코리아 공식 자료로 정리.',
+body='''<p class="lead">다이슨 선풍기형 공기청정기(TP·HP·DP·PH 계열)는 대부분 <b>360º 글라스 헤파+탄소 필터(965432-01)</b> 하나로 통합돼 있고, <b>하루 12시간 쓰면 12개월</b>마다 바꾸라는 것이 다이슨코리아의 안내입니다. 빅+콰이엇(BP02·BP03·BP04)과 퓨어 쿨 미(BP01)는 필터가 따로 있으니 모델 코드부터 확인하세요.</p>
+<h2>먼저 모델 코드를 확인하세요</h2>
+<p>다이슨 제품은 '퓨어쿨', '쿨 포름알데히드'처럼 이름이 비슷해 이름만으로는 헷갈립니다. 다이슨코리아 고객지원의 필터 선택 화면도 제품명 뒤에 <b>TP04, HP09, PH04, BP03</b> 같은 모델 코드를 붙여 구분합니다. 필터를 고를 때는 이 두세 글자와 숫자만 맞추면 됩니다.</p>
+<ul><li>TP: 쿨(선풍기 겸용) 공기청정기</li>
+<li>HP: 핫앤쿨(온풍기 겸용) 공기청정기</li>
+<li>DP: 데스크형</li>
+<li>PH: 가습 공기청정기</li>
+<li>BP: 빅+콰이엇, 퓨어 쿨 미</li></ul>
+<p>최근 이름이 바뀐 제품은 새 이름과 코드가 함께 표기됩니다. 예를 들어 다이슨코리아는 쿨 공기청정기 PC2를 TP12, 핫앤쿨 공기청정기 HP2를 HP12, 가습 공기청정기 PH2를 PH05로 함께 적습니다.</p>
+<h2>모델별 정품 필터</h2>
+<table><thead><tr><th>모델</th><th>정품 필터 (품번)</th><th>교체 주기</th></tr></thead><tbody>
+<tr><td>TP·HP·DP·PH</td><td>360º 글라스 헤파+탄소 필터 (965432-01)</td><td>12개월 (하루 12시간)</td></tr>
+<tr><td>BP02·03·04</td><td>헤파 H13 필터 (972132-01)</td><td>5년 (하루 12시간)</td></tr>
+<tr><td>BP03</td><td>활성 탄소 필터(BP03)</td><td>헤파 필터와 별도</td></tr>
+<tr><td>BP04</td><td>K-탄소 필터</td><td>헤파 필터와 별도</td></tr>
+<tr><td>BP01</td><td>360º 글라스 헤파 필터(BP01)</td><td>BP01 전용</td></tr>
+<tr><td>허쉬젯</td><td>허쉬젯 컴팩트용 360° 정전기 집진+포름알데히드 필터</td><td>최대 5년 (하루 12시간)</td></tr>
+</tbody></table>
+<p>첫 줄의 965432-01을 같이 쓰는 모델은 TP04, HP04, DP04, TP06, HP06, TP07, HP07, TP09, HP09, TP7A, TP10, TP11(PC1), PH01, PH02, PH04입니다. 다이슨코리아의 퓨어쿨(TP04) 필터 페이지에 적힌 호환 제품 목록을 그대로 옮긴 것입니다. 이 목록에 PC2(TP12)·HP2(HP12)·PH2(PH05)는 없으니, 신형을 쓴다면 공식몰에서 해당 모델 페이지를 따로 확인하세요.</p>
+<h2>교체 주기와 교체하지 않는 필터</h2>
+<p>다이슨코리아는 헤파+탄소 필터를 하루 12시간 사용 기준 12개월 뒤 교체하라고 안내하고, 기기에 필터 교체 표시가 뜨면 바꾸라고 권합니다. 필터가 오염 물질로 막히면 냄새를 방으로 내보낼 수 있다는 설명도 덧붙입니다.</p>
+<p>포름알데히드 모델(TP09·HP09 등)에 들어 있는 <b>촉매 필터는 영구적이라 바꿀 필요가 없습니다.</b> 필터를 살 때 촉매 필터까지 함께 살 필요는 없다는 뜻입니다. 빅+콰이엇의 헤파 H13 필터는 수명이 5년으로 길지만, BP03·BP04는 탄소 필터가 따로 있어 헤파 필터와 구분해 관리해야 합니다.</p>
+<h2>직구·오픈마켓에서 살 때 주의할 점</h2>
+<p>같은 필터라도 나라마다 품번이 다를 수 있습니다. 다이슨 미국 사이트는 TP06·HP06·PH01·PH02용 필터를 <b>970341-01</b>로 판매하고, 다이슨코리아는 이 모델들을 965432-01 호환 목록에 넣고 있습니다. 해외 품번으로 검색해 나온 상품이라면 판매 페이지의 적용 모델에 내 모델 코드가 있는지 다시 확인하세요.</p>
+<p>오픈마켓에는 'TP04 호환' 필터가 많습니다. 판매처가 적용 모델을 적어 둔 제품이지만 다이슨 정품은 아닙니다. 다이슨코리아는 정품 부품을 써야 제품 보증이 유지되고, 정품 부품은 12개월 동안 보증된다고 안내합니다. 보증 기간이 남았다면 정품을 고르는 편이 안전합니다.</p>
+<h2>필터 사기 전 체크리스트</h2>
+<ul class="check">
+<li>본체 라벨이나 앱에서 모델 코드(TP04, HP09, BP03 등) 확인</li>
+<li>TP·HP·DP·PH 계열이면 360º 글라스 헤파+탄소 필터(965432-01) 호환 목록에 내 모델이 있는지 확인</li>
+<li>빅+콰이엇이면 헤파 H13 필터와 탄소 필터를 따로 구분</li>
+<li>포름알데히드 모델의 촉매 필터는 교체 대상이 아님</li>
+<li>교체 전 전원을 끄고 플러그를 뽑기</li>
+<li>교체 날짜를 기록해 두고 12개월 뒤 다시 점검</li>
+</ul>''',
+refs=['dy_parts','dy_tp04','dy_glass','dy_filter','dy_h13','dy_bp04','dy_us']),
 ]
 
 ABOUT='''<h1>필터맞춤 소개</h1>
