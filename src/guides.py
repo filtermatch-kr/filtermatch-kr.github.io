@@ -189,4 +189,4 @@ ABOUT='''<h1>필터맞춤 소개</h1>
 <h2>수익과 독립성</h2>
 <p>이 사이트는 쿠팡 파트너스 활동의 일환으로 구매 링크에서 일정액의 수수료를 받으며, 앞으로 광고를 붙일 수 있습니다. 어느 제조사와도 관계가 없고, 수수료나 광고가 어떤 필터를 싣고 빼는지에 영향을 주지 않습니다.</p>
 <h2>정정·문의</h2>
-<p>잘못된 필터 코드나 빠진 모델을 발견하면 <a href="https://github.com/filtermatch-kr/filtermatch-kr.github.io/issues" rel="noopener">GitHub 이슈</a>로 알려 주세요. 출처를 확인한 뒤 고칩니다.</p>'''
+<p>잘못된 필터 코드나 빠진 모델을 발견하면 이메일(<a href="mailto:hoochi1213@gmail.com">hoochi1213@gmail.com</a>)로 알려 주세요. 출처를 확인한 뒤 고칩니다.</p>'''
