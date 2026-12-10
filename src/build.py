@@ -40,6 +40,15 @@ SRC={
  'xm1':{'n':'Xiaomi 공식 — 4 Lite 필터 사양','u':'https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite-filter/specs/'},
  'xm2':{'n':'Xiaomi 공식 — 공기청정기 4 필터 사양','u':'https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-filter/specs/'},
  'xm3':{'n':'Mi Store 스위스 — 샤오미 공기청정기 교체 필터 호환표','u':'https://helpcenter.mi-store.ch/en/support/solutions/articles/77000601066-which-replacement-filter-is-compatible-with-my-air-purifier-'},
+ 'ss2':{'n':'삼성전자서비스 부품 쇼핑 — 큐브 초미세청정 집진필터(CFX-H180D)','u':'https://www.samsungsvc.co.kr/shop/product/0000029352'},
+ 'ss3':{'n':'삼성전자서비스 부품 쇼핑 — 공기청정기 집진필터(CFX-H101D)','u':'https://www.samsungsvc.co.kr/shop/product/0000012367'},
+ 'ss4':{'n':'삼성전자서비스 부품 쇼핑 — 공기청정기 필터(CFX-2HSA)','u':'https://www.samsungsvc.co.kr/shop/product/0000008004'},
+ 'wg2':{'n':'G마켓 위닉스 본사직영 필터 상품','u':'https://item.gmarket.co.kr/Item?goodsCode=2606258195'},
+ 'lg4':{'n':'LG전자 공식몰 — 에어로타워/에어로퍼니처 매연 특화필터','u':'https://www.lge.co.kr/care-accessories/hydro/adq75133534'},
+ 'cw1':{'n':'쿠팡 판매 페이지 (AP-3018B 호환)','u':'https://www.coupang.com/vp/products/8551233641'},
+ 'cw2':{'n':'쿠팡 판매 페이지 (APMS-0815C 호환)','u':'https://www.coupang.com/vp/products/176030506'},
+ 'cw3':{'n':'쿠팡 판매 페이지 (AP-1013F 호환)','u':'https://www.coupang.com/vp/products/8549522215'},
+ 'cw4':{'n':'11번가 판매 페이지 (APT-1014E 호환)','u':'https://m.11st.co.kr/products/6657778948'},
 }
 os.makedirs(OUT+'/assets',exist_ok=True); os.makedirs(OUT+'/brand',exist_ok=True); os.makedirs(OUT+'/guide',exist_ok=True)
 open(OUT+'/assets/data.js','w').write('window.FM_DATA='+json.dumps(D,ensure_ascii=False,indent=0)+';\nwindow.FM_SRC='+json.dumps(SRC,ensure_ascii=False)+';\n')
