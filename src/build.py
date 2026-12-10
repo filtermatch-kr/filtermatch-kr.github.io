@@ -35,6 +35,8 @@ SRC={
  'l3':{'n':'다나와 LG 퓨리케어 필터 기획전','u':'https://plan.danawa.com/info/index.php?nPlanSeq=7896'},
  'dy1':{'n':'다이슨코리아 공식몰 360º 글라스 헤파+탄소 필터','u':'https://www.dyson.co.kr/360-glass-hepa-carbon-air-purifier-filter'},
  'dy2':{'n':'다이슨코리아 공식몰 헤파 H13 필터','u':'https://www.dyson.co.kr/hepa-h13-filter-972132-01'},
+ 'dy3':{'n':'다이슨코리아 공기청정기 필터 안내','u':'https://www.dyson.co.kr/support/purifier-filter'},
+ 'dy4':{'n':'다이슨코리아 공식몰 활성 탄소 필터(BP03)','u':'https://www.dyson.co.kr/activated-carbon-filter-972133-03'},
  'xm1':{'n':'Xiaomi 공식 — 4 Lite 필터 사양','u':'https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite-filter/specs/'},
  'xm2':{'n':'Xiaomi 공식 — 공기청정기 4 필터 사양','u':'https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-filter/specs/'},
  'xm3':{'n':'Mi Store 스위스 — 샤오미 공기청정기 교체 필터 호환표','u':'https://helpcenter.mi-store.ch/en/support/solutions/articles/77000601066-which-replacement-filter-is-compatible-with-my-air-purifier-'},
@@ -52,7 +54,9 @@ BR=[('samsung','삼성전자','삼성','삼성 공기청정기 필터 찾기 —
  ('cuckoo','쿠쿠전자','쿠쿠','쿠쿠 공기청정기 필터 찾기 — 모델별 필터 코드',
   ['쿠쿠 공기청정기 모델명은 <b>AC-</b>로, 필터 코드는 <b>ACF-</b> 또는 <b>ACFS-</b>로 시작합니다.','판매처에서는 필터 모양별로 W툴·U툴·X툴처럼 부르기도 합니다.','모델명 끝 글자(색상·옵션)가 달라도 같은 필터를 쓰는 경우가 많지만, 구매 전 판매 페이지의 적용 모델을 꼭 확인하세요.']),
  ('xiaomi','샤오미','샤오미','샤오미 공기청정기 필터 찾기 — 미에어·스마트 공기청정기 4 필터 코드',
-  ['샤오미 필터 모델명은 M8R-FLH, M17-FLP-GL처럼 <b>M…-FL…</b> 형태입니다. 본체 모델명과는 다른 번호입니다.','이름에 같은 "4"가 들어가도 공기청정기 4와 4 Lite 필터는 지름과 높이가 달라 서로 맞지 않습니다.','필터 잔여 수명은 Xiaomi Home 앱에서 확인할 수 있습니다.'])]
+  ['샤오미 필터 모델명은 M8R-FLH, M17-FLP-GL처럼 <b>M…-FL…</b> 형태입니다. 본체 모델명과는 다른 번호입니다.','이름에 같은 "4"가 들어가도 공기청정기 4와 4 Lite 필터는 지름과 높이가 달라 서로 맞지 않습니다.','필터 잔여 수명은 Xiaomi Home 앱에서 확인할 수 있습니다.']),
+ ('dyson','다이슨','다이슨','다이슨 공기청정기 필터 찾기 — TP·HP·PH·BP 모델별 정품 필터 품번',
+  ['다이슨 정품 필터 품번은 965432-01처럼 <b>숫자 6자리-2자리</b> 형태입니다.','필터는 제품 이름보다 <b>모델 코드</b>(TP04, HP09, PH04, BP03 등)로 고르는 편이 정확합니다.','빅+콰이엇과 허쉬젯 컴팩트는 헤파 필터와 탄소 필터를 따로 바꿉니다.'])]
 e=html.escape
 def nav(cur):
     items=[('/','홈')]+[('/brand/%s.html'%s,short) for s,b,short,t,tips in BR]+[('/water.html','정수기'),('/guide/','가이드'),('/about.html','소개')]
@@ -145,7 +149,7 @@ for s,b,short,t,tips in BR:
     tipshtml='<section class="band"><div class="wrap doc art">'+ib+refs(ir)+'</div></section>\n'+tipshtml
     p=page(path,b,t,desc,'%s 공기청정기 필터 찾기'%short,'%s 공기청정기 시리즈명이나 필터 코드를 입력하세요. 아래 목록은 모델별 교체 필터 코드입니다.'%short,'<div class="crumb"><a href="/">홈</a> › %s</div>'%short,chips)
     open(OUT+path,'w').write(p+tail(tipshtml))
-wtips='<section class="band"><div class="wrap"><h2>정수기 필터 고를 때 알아 둘 점</h2><ul><li>국내 정수기는 렌탈이 많아 방문 관리로 필터를 바꾸는 경우가 많습니다. 이 목록은 직접 교체하는 자가관리 정수기와 냉장고 정수기용입니다.</li><li>삼성 정수기는 12개월 또는 1,500리터를 쓰면 SmartThings 앱으로 교체 시기를 알려 줍니다. 필터 교체 알림이 뜨면 필터 2개를 함께 바꿔야 하는 모델도 있습니다.</li><li>호환 필터 세트는 판매처가 적용 모델을 표기한 제품입니다. 정품이 아니므로 구매 전 적용 모델과 필터 개수를 꼭 확인하세요.</li></ul></div></section>\n'
+wtips='<section class="band"><div class="wrap"><h2>정수기 필터 고를 때 알아 둘 점</h2><ul><li>국내 정수기는 렌탈이 많아 방문 관리로 필터를 바꾸는 경우가 많습니다. 이 목록은 직접 교체하는 자가관리 정수기와 냉장고 정수기용입니다.</li><li>삼성 정수기는 12개월 또는 1,500리터를 쓰면 SmartThings 앱으로 교체 시기를 알려 줍니다. 필터 교체 알림이 뜨면 필터 2개를 함께 바꿔야 하는 모델도 있습니다.</li><li>호환 필터 세트는 판매처가 적용 모델을 표기한 제품입니다. 정품이 아니므로 구매 전 적용 모델과 필터 개수를 꼭 확인하세요.</li><li>필터 단계별 역할과 교체 주기는 <a href="/guide/water-filter-cycle.html">정수기 필터 종류와 교체 주기</a>에 정리했습니다.</li></ul></div></section>\n'
 wp=page('/water.html','','정수기 필터 찾기 — 삼성·코웨이·쿠쿠 모델별 교체 필터','정수기·냉장고 정수기 모델별 교체 필터 코드 %d건. 삼성 HAF-HIM·HAF-CIN부터 코웨이·쿠쿠·청호 호환 필터 세트까지 검색하고 다음 교체일을 계산하세요.'%len(WAT),'정수기 필터 찾기','정수기 모델명이나 필터 코드를 입력하세요. 예: HAF-HIM, CHP-8100, 냉장고','<div class="crumb"><a href="/">홈</a> › 정수기</div>','','정수기')
 open(OUT+'/water.html','w').write(wp+tail(wtips))
 priv=head('개인정보처리방침 — 필터맞춤','필터맞춤 개인정보처리방침','/privacy.html')+'''
@@ -175,7 +179,7 @@ for g in GUIDES:
     inner='<h1>%s</h1><p class="meta">필터맞춤 · %s 갱신</p>'%(e(g['title']),DATE)+g['body']+refs(g['refs'])+'<h2>다른 가이드</h2><ul>'+others+'</ul><p class="cta"><a href="/">내 공기청정기 필터 코드 찾기 →</a></p>'
     open(OUT+path,'w').write(art(path,g['title']+' — 필터맞춤',g['desc'],'<div class="crumb"><a href="/">홈</a> › <a href="/guide/">가이드</a></div>',inner))
 gi='<h1>필터 가이드</h1><p>필터를 사고 관리할 때 자주 헷갈리는 내용을 제조사 고객지원 안내를 근거로 정리했습니다.</p><ul class="glist">'+''.join('<li><a href="/guide/%s.html">%s</a><p>%s</p></li>'%(g['slug'],e(g['title']),e(g['desc'])) for g in GUIDES)+'</ul>'
-open(OUT+'/guide/index.html','w').write(art('/guide/','필터 가이드 — 필터맞춤','공기청정기 필터 교체 주기, 헤파필터 등급, 정품과 호환 필터, 세척 필터 구분법 정리.','<div class="crumb"><a href="/">홈</a> › 가이드</div>',gi))
+open(OUT+'/guide/index.html','w').write(art('/guide/','필터 가이드 — 필터맞춤','공기청정기 필터 교체 주기, 헤파필터 등급, 정품과 호환 필터, 세척 필터 구분법, 필터 리셋 방법, 다이슨 필터 고르기, 정수기 필터 종류와 교체 주기 정리.','<div class="crumb"><a href="/">홈</a> › 가이드</div>',gi))
 open(OUT+'/about.html','w').write(art('/about.html','필터맞춤 소개','필터맞춤이 필터 데이터를 모으고 확인하는 방법, 운영 원칙과 정정 요청 방법.','',ABOUT))
 urls=['/']+['/brand/%s.html'%s for s,*_ in BR]+['/water.html','/guide/']+['/guide/%s.html'%g['slug'] for g in GUIDES]+['/about.html','/privacy.html']
 open(OUT+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n'%(SITE,u,DATE) for u in urls)+'</urlset>\n')
