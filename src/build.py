@@ -45,6 +45,7 @@ os.makedirs(OUT+'/assets',exist_ok=True); os.makedirs(OUT+'/brand',exist_ok=True
 open(OUT+'/assets/data.js','w').write('window.FM_DATA='+json.dumps(D,ensure_ascii=False,indent=0)+';\nwindow.FM_SRC='+json.dumps(SRC,ensure_ascii=False)+';\n')
 for f in ['style.css','app.js']: open(OUT+'/assets/'+f,'w').write(open(f).read())
 open(OUT+'/.nojekyll','w').write('')
+open(OUT+'/ads.txt','w').write('google.com, pub-6864552472625149, DIRECT, f08c47fec0942fa0\n')
 BR=[('samsung','삼성전자','삼성','삼성 공기청정기 필터 찾기 — 블루스카이·큐브 모델별 필터 코드',
   ['블루스카이·큐브 시리즈의 필터 코드는 대부분 <b>CFX-</b>로 시작합니다.','같은 블루스카이라도 숫자(3000, 5000, 7000)와 평형에 따라 필터가 다릅니다.','삼성닷컴의 필터 찾기는 정확한 모델명이 있어야 하니, 본체 라벨의 모델명(예: AX…)을 먼저 확인하세요.']),
  ('lg','LG전자','LG','LG 공기청정기 필터 찾기 — 퓨리케어 360˚ 모델별 필터 코드',
@@ -77,6 +78,8 @@ def head(title,desc,path):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{SITE}{path}">
+<meta name="google-adsense-account" content="ca-pub-6864552472625149">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6864552472625149" crossorigin="anonymous"></script>
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE}{path}">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="/assets/style.css?v={VER}">
