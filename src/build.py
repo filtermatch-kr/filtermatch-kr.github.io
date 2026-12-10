@@ -49,6 +49,9 @@ SRC={
  'cw2':{'n':'쿠팡 판매 페이지 (APMS-0815C 호환)','u':'https://www.coupang.com/vp/products/176030506'},
  'cw3':{'n':'쿠팡 판매 페이지 (AP-1013F 호환)','u':'https://www.coupang.com/vp/products/8549522215'},
  'cw4':{'n':'11번가 판매 페이지 (APT-1014E 호환)','u':'https://m.11st.co.kr/products/6657778948'},
+ 'cu2':{'n':'쿠쿠몰 공기청정기 필터(AC-T툴 호환) ACF-TMT20','u':'https://www.cuckoo.co.kr/mall/productView?productNo=4623'},
+ 'cu3':{'n':'쿠쿠몰 공기청정기 필터(AC-28AH툴 전용) ACF-AHMT10','u':'https://www.cuckoo.co.kr/mall/productView?productNo=7461'},
+ 'cu4':{'n':'쿠쿠몰 공기청정기 필터(AC-R툴 호환) ACF-RMT10','u':'https://www.cuckoo.co.kr/mall/productView?productNo=5416'},
 }
 os.makedirs(OUT+'/assets',exist_ok=True); os.makedirs(OUT+'/brand',exist_ok=True); os.makedirs(OUT+'/guide',exist_ok=True)
 open(OUT+'/assets/data.js','w').write('window.FM_DATA='+json.dumps(D,ensure_ascii=False,indent=0)+';\nwindow.FM_SRC='+json.dumps(SRC,ensure_ascii=False)+';\n')
