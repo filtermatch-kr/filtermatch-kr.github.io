@@ -924,6 +924,51 @@ window.FM_DATA=[
 "t": "o",
 "s": "cu4",
 "l": ""
+},
+{
+"b": "삼성전자",
+"m": "HC-C130C / HC-C131 / HC-M140 / HC-N130 / HC-R350V / HC-S110 / HC-S380BB / HC-W100~W104 계열",
+"c": "CFX-2FSA",
+"n": "공기청정기 필터 (부품번호 DB63-01177B)",
+"t": "o",
+"s": "ss5",
+"l": ""
+},
+{
+"b": "LG전자",
+"m": "퓨리케어 360˚",
+"c": "PFSACC01",
+"n": "360˚ 퓨리탈취청정 G 필터 (H13)",
+"t": "o",
+"s": "lg5",
+"l": ""
+},
+{
+"b": "LG전자",
+"m": "퓨리케어 360˚",
+"c": "PFSADC01",
+"n": "360˚ 퓨리탈취청정 G 펫 필터 (H13, 광촉매)",
+"t": "o",
+"s": "lg5",
+"l": ""
+},
+{
+"b": "LG전자",
+"m": "퓨리케어 360˚",
+"c": "PFSALC01",
+"n": "360˚ 퓨리탈취청정 M 필터 (H13)",
+"t": "o",
+"s": "lg5",
+"l": ""
+},
+{
+"b": "위닉스",
+"m": "타워 프라임 (APRE833-JWK / APRM833-JWK / APRW833-JWK / APRG693-JWK / APRG993-KWK)",
+"c": "CAF-N0P5",
+"n": "타워 프라임 필터세트 플러스",
+"t": "o",
+"s": "wx1",
+"l": ""
 }
 ];
-window.FM_SRC={"d1": {"n": "다나와 공기청정기 필터 기획전", "u": "https://plan.danawa.com/info/?nPlanSeq=12133"}, "w1": {"n": "다나와 위닉스 제로 시리즈 필터 총정리", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=8185"}, "w2": {"n": "다나와 위닉스 타워 시리즈 필터 총정리", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=8184"}, "w3": {"n": "다나와 위닉스 필터 기획전", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=8406"}, "wg": {"n": "G마켓 위닉스 본사직영관", "u": "https://www.gmarket.co.kr/n/brandshop/winix/all?p=1"}, "ss": {"n": "삼성전자서비스 부품 쇼핑", "u": "https://www.samsungsvc.co.kr/shop/product/0000005431"}, "cu": {"n": "SSG 상품 정보", "u": "https://m.ssg.com/item/itemView.ssg?itemId=1000690568473"}, "cx": {"n": "SSG 상품 정보", "u": "https://www.ssg.com/item/itemView.ssg?itemId=1000039670565"}, "s7": {"n": "다나와 삼성 블루스카이 필터 총정리", "u": "https://plan.danawa.com/info/?nPlanSeq=7894"}, "s8": {"n": "다나와 삼성 비스포크 큐브에어 필터 정리", "u": "https://plan.danawa.com/info/?nPlanSeq=7892"}, "sa": {"n": "다나와 CFX-A100D 상품 정보", "u": "https://prod.danawa.com/info/?pcode=3788002"}, "l1": {"n": "다나와 LG 퓨리케어 시리즈 필터 총정리", "u": "https://plan.danawa.com/info/?nPlanSeq=7895"}, "l2": {"n": "다나와 공기청정기 필터 기획전 (LG)", "u": "https://plan.danawa.com/info/?nPlanSeq=8406"}, "sw1": {"n": "삼성닷컴 HAF-HIM 필터", "u": "https://www.samsung.com/sec/kitchen-accessories/accessories-haf-him-d2c/HAF-HIM"}, "sw2": {"n": "삼성전자서비스 HAF-HIN", "u": "https://www.samsungsvc.co.kr/shop/product/0000144546"}, "sw3": {"n": "삼성전자서비스 HAF-CIN", "u": "https://www.samsungsvc.co.kr/shop/product/0000006127"}, "sw4": {"n": "삼성전자서비스 HAFIN1", "u": "https://www.samsungsvc.co.kr/shop/product/0000005038"}, "c1": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/2672658170"}, "c2": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/2698444332"}, "c3": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/2761776515"}, "c4": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/1508737991"}, "c5": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/1821279257"}, "c6": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/8660422772"}, "c7": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/2697055386"}, "l3": {"n": "다나와 LG 퓨리케어 필터 기획전", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=7896"}, "dy1": {"n": "다이슨코리아 공식몰 360º 글라스 헤파+탄소 필터", "u": "https://www.dyson.co.kr/360-glass-hepa-carbon-air-purifier-filter"}, "dy2": {"n": "다이슨코리아 공식몰 헤파 H13 필터", "u": "https://www.dyson.co.kr/hepa-h13-filter-972132-01"}, "dy3": {"n": "다이슨코리아 공기청정기 필터 안내", "u": "https://www.dyson.co.kr/support/purifier-filter"}, "dy4": {"n": "다이슨코리아 공식몰 활성 탄소 필터(BP03)", "u": "https://www.dyson.co.kr/activated-carbon-filter-972133-03"}, "xm1": {"n": "Xiaomi 공식 — 4 Lite 필터 사양", "u": "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite-filter/specs/"}, "xm2": {"n": "Xiaomi 공식 — 공기청정기 4 필터 사양", "u": "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-filter/specs/"}, "xm3": {"n": "Mi Store 스위스 — 샤오미 공기청정기 교체 필터 호환표", "u": "https://helpcenter.mi-store.ch/en/support/solutions/articles/77000601066-which-replacement-filter-is-compatible-with-my-air-purifier-"}, "ss2": {"n": "삼성전자서비스 부품 쇼핑 — 큐브 초미세청정 집진필터(CFX-H180D)", "u": "https://www.samsungsvc.co.kr/shop/product/0000029352"}, "ss3": {"n": "삼성전자서비스 부품 쇼핑 — 공기청정기 집진필터(CFX-H101D)", "u": "https://www.samsungsvc.co.kr/shop/product/0000012367"}, "ss4": {"n": "삼성전자서비스 부품 쇼핑 — 공기청정기 필터(CFX-2HSA)", "u": "https://www.samsungsvc.co.kr/shop/product/0000008004"}, "wg2": {"n": "G마켓 위닉스 본사직영 필터 상품", "u": "https://item.gmarket.co.kr/Item?goodsCode=2606258195"}, "lg4": {"n": "LG전자 공식몰 — 에어로타워/에어로퍼니처 매연 특화필터", "u": "https://www.lge.co.kr/care-accessories/hydro/adq75133534"}, "cw1": {"n": "쿠팡 판매 페이지 (AP-3018B 호환)", "u": "https://www.coupang.com/vp/products/8551233641"}, "cw2": {"n": "쿠팡 판매 페이지 (APMS-0815C 호환)", "u": "https://www.coupang.com/vp/products/176030506"}, "cw3": {"n": "쿠팡 판매 페이지 (AP-1013F 호환)", "u": "https://www.coupang.com/vp/products/8549522215"}, "cw4": {"n": "11번가 판매 페이지 (APT-1014E 호환)", "u": "https://m.11st.co.kr/products/6657778948"}, "cu2": {"n": "쿠쿠몰 공기청정기 필터(AC-T툴 호환) ACF-TMT20", "u": "https://www.cuckoo.co.kr/mall/productView?productNo=4623"}, "cu3": {"n": "쿠쿠몰 공기청정기 필터(AC-28AH툴 전용) ACF-AHMT10", "u": "https://www.cuckoo.co.kr/mall/productView?productNo=7461"}, "cu4": {"n": "쿠쿠몰 공기청정기 필터(AC-R툴 호환) ACF-RMT10", "u": "https://www.cuckoo.co.kr/mall/productView?productNo=5416"}};
+window.FM_SRC={"d1": {"n": "다나와 공기청정기 필터 기획전", "u": "https://plan.danawa.com/info/?nPlanSeq=12133"}, "w1": {"n": "다나와 위닉스 제로 시리즈 필터 총정리", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=8185"}, "w2": {"n": "다나와 위닉스 타워 시리즈 필터 총정리", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=8184"}, "w3": {"n": "다나와 위닉스 필터 기획전", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=8406"}, "wg": {"n": "G마켓 위닉스 본사직영관", "u": "https://www.gmarket.co.kr/n/brandshop/winix/all?p=1"}, "ss": {"n": "삼성전자서비스 부품 쇼핑", "u": "https://www.samsungsvc.co.kr/shop/product/0000005431"}, "cu": {"n": "SSG 상품 정보", "u": "https://m.ssg.com/item/itemView.ssg?itemId=1000690568473"}, "cx": {"n": "SSG 상품 정보", "u": "https://www.ssg.com/item/itemView.ssg?itemId=1000039670565"}, "s7": {"n": "다나와 삼성 블루스카이 필터 총정리", "u": "https://plan.danawa.com/info/?nPlanSeq=7894"}, "s8": {"n": "다나와 삼성 비스포크 큐브에어 필터 정리", "u": "https://plan.danawa.com/info/?nPlanSeq=7892"}, "sa": {"n": "다나와 CFX-A100D 상품 정보", "u": "https://prod.danawa.com/info/?pcode=3788002"}, "l1": {"n": "다나와 LG 퓨리케어 시리즈 필터 총정리", "u": "https://plan.danawa.com/info/?nPlanSeq=7895"}, "l2": {"n": "다나와 공기청정기 필터 기획전 (LG)", "u": "https://plan.danawa.com/info/?nPlanSeq=8406"}, "sw1": {"n": "삼성닷컴 HAF-HIM 필터", "u": "https://www.samsung.com/sec/kitchen-accessories/accessories-haf-him-d2c/HAF-HIM"}, "sw2": {"n": "삼성전자서비스 HAF-HIN", "u": "https://www.samsungsvc.co.kr/shop/product/0000144546"}, "sw3": {"n": "삼성전자서비스 HAF-CIN", "u": "https://www.samsungsvc.co.kr/shop/product/0000006127"}, "sw4": {"n": "삼성전자서비스 HAFIN1", "u": "https://www.samsungsvc.co.kr/shop/product/0000005038"}, "c1": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/2672658170"}, "c2": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/2698444332"}, "c3": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/2761776515"}, "c4": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/1508737991"}, "c5": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/1821279257"}, "c6": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/8660422772"}, "c7": {"n": "11번가 판매 페이지", "u": "https://www.11st.co.kr/products/2697055386"}, "l3": {"n": "다나와 LG 퓨리케어 필터 기획전", "u": "https://plan.danawa.com/info/index.php?nPlanSeq=7896"}, "dy1": {"n": "다이슨코리아 공식몰 360º 글라스 헤파+탄소 필터", "u": "https://www.dyson.co.kr/360-glass-hepa-carbon-air-purifier-filter"}, "dy2": {"n": "다이슨코리아 공식몰 헤파 H13 필터", "u": "https://www.dyson.co.kr/hepa-h13-filter-972132-01"}, "dy3": {"n": "다이슨코리아 공기청정기 필터 안내", "u": "https://www.dyson.co.kr/support/purifier-filter"}, "dy4": {"n": "다이슨코리아 공식몰 활성 탄소 필터(BP03)", "u": "https://www.dyson.co.kr/activated-carbon-filter-972133-03"}, "xm1": {"n": "Xiaomi 공식 — 4 Lite 필터 사양", "u": "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite-filter/specs/"}, "xm2": {"n": "Xiaomi 공식 — 공기청정기 4 필터 사양", "u": "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-filter/specs/"}, "xm3": {"n": "Mi Store 스위스 — 샤오미 공기청정기 교체 필터 호환표", "u": "https://helpcenter.mi-store.ch/en/support/solutions/articles/77000601066-which-replacement-filter-is-compatible-with-my-air-purifier-"}, "ss2": {"n": "삼성전자서비스 부품 쇼핑 — 큐브 초미세청정 집진필터(CFX-H180D)", "u": "https://www.samsungsvc.co.kr/shop/product/0000029352"}, "ss3": {"n": "삼성전자서비스 부품 쇼핑 — 공기청정기 집진필터(CFX-H101D)", "u": "https://www.samsungsvc.co.kr/shop/product/0000012367"}, "ss4": {"n": "삼성전자서비스 부품 쇼핑 — 공기청정기 필터(CFX-2HSA)", "u": "https://www.samsungsvc.co.kr/shop/product/0000008004"}, "wg2": {"n": "G마켓 위닉스 본사직영 필터 상품", "u": "https://item.gmarket.co.kr/Item?goodsCode=2606258195"}, "lg4": {"n": "LG전자 공식몰 — 에어로타워/에어로퍼니처 매연 특화필터", "u": "https://www.lge.co.kr/care-accessories/hydro/adq75133534"}, "cw1": {"n": "쿠팡 판매 페이지 (AP-3018B 호환)", "u": "https://www.coupang.com/vp/products/8551233641"}, "cw2": {"n": "쿠팡 판매 페이지 (APMS-0815C 호환)", "u": "https://www.coupang.com/vp/products/176030506"}, "cw3": {"n": "쿠팡 판매 페이지 (AP-1013F 호환)", "u": "https://www.coupang.com/vp/products/8549522215"}, "cw4": {"n": "11번가 판매 페이지 (APT-1014E 호환)", "u": "https://m.11st.co.kr/products/6657778948"}, "cu2": {"n": "쿠쿠몰 공기청정기 필터(AC-T툴 호환) ACF-TMT20", "u": "https://www.cuckoo.co.kr/mall/productView?productNo=4623"}, "cu3": {"n": "쿠쿠몰 공기청정기 필터(AC-28AH툴 전용) ACF-AHMT10", "u": "https://www.cuckoo.co.kr/mall/productView?productNo=7461"}, "cu4": {"n": "쿠쿠몰 공기청정기 필터(AC-R툴 호환) ACF-RMT10", "u": "https://www.cuckoo.co.kr/mall/productView?productNo=5416"}, "ss5": {"n": "삼성전자서비스 부품 쇼핑 — 공기청정기 필터(CFX-2FSA)", "u": "https://www.samsungsvc.co.kr/shop/product/0000005432"}, "lg5": {"n": "LG전자 고객지원 — 공기청정기 필터 종류와 등급", "u": "https://www.lge.co.kr/support/solutions-20151419829672"}, "wx1": {"n": "위닉스 공식몰 — 타워 프라임 필터세트 플러스(CAF-N0P5)", "u": "https://www.winix.com/product/1456"}};

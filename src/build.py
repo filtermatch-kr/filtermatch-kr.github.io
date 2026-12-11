@@ -52,6 +52,9 @@ SRC={
  'cu2':{'n':'쿠쿠몰 공기청정기 필터(AC-T툴 호환) ACF-TMT20','u':'https://www.cuckoo.co.kr/mall/productView?productNo=4623'},
  'cu3':{'n':'쿠쿠몰 공기청정기 필터(AC-28AH툴 전용) ACF-AHMT10','u':'https://www.cuckoo.co.kr/mall/productView?productNo=7461'},
  'cu4':{'n':'쿠쿠몰 공기청정기 필터(AC-R툴 호환) ACF-RMT10','u':'https://www.cuckoo.co.kr/mall/productView?productNo=5416'},
+ 'ss5':{'n':'삼성전자서비스 부품 쇼핑 — 공기청정기 필터(CFX-2FSA)','u':'https://www.samsungsvc.co.kr/shop/product/0000005432'},
+ 'lg5':{'n':'LG전자 고객지원 — 공기청정기 필터 종류와 등급','u':'https://www.lge.co.kr/support/solutions-20151419829672'},
+ 'wx1':{'n':'위닉스 공식몰 — 타워 프라임 필터세트 플러스(CAF-N0P5)','u':'https://www.winix.com/product/1456'},
 }
 os.makedirs(OUT+'/assets',exist_ok=True); os.makedirs(OUT+'/brand',exist_ok=True); os.makedirs(OUT+'/guide',exist_ok=True)
 open(OUT+'/assets/data.js','w').write('window.FM_DATA='+json.dumps(D,ensure_ascii=False,indent=0)+';\nwindow.FM_SRC='+json.dumps(SRC,ensure_ascii=False)+';\n')
